@@ -1,0 +1,53 @@
+body{
+    background-image: url(valentines-day-zoom-backgrounds-hearts-1643038425.webp);
+    background-repeat: no-repeat;
+    background-size: cover;
+    text-align: center;
+    align-items: center;
+}
+h1{
+    color: rgb(114, 8, 8);
+    font-size: 50px;
+    margin-top: 200px;
+    padding-bottom: 10px;
+    padding-top: 10px;
+    font-family: "Allura", cursive;
+}
+button{
+    font-size: 30px;
+    margin: 20px;
+    padding: 15px 40px;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    background-color: tomato;
+    color: white;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    letter-spacing: 1px;
+}
+
+button:hover{
+    background-color: #ff6347;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+button:active{
+    transform: translateY(-1px);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+button:first-of-type{
+    background-color: #ff4458;
+}
+
+button:first-of-type:hover{
+    background-color: #ff6347;
+}
+#igen{
+    padding-bottom: 120px;
+    letter-spacing: 5px;
+}
+
